@@ -1,0 +1,19 @@
+{
+  "name": "Spiti Shopkeeper POS",
+  "short_name": "Spiti POS",
+  "description": "Premium offline-first transaction and inventory ledger for shop tablets.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#080c14",
+  "theme_color": "#00f2fe",
+  "orientation": "any",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
